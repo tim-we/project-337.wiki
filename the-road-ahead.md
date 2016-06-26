@@ -1,14 +1,12 @@
 # Ideen
 
 
-## Spielwelt:
-
-### Hintergrund:
+## Hintergrund:
 
 Schwarz. Zufällig verteilte Sterne, dargestellt als (in sinnvollem Rahmen) zufällig große, runde Punkte. Eventuell Transparenter Übergang. 
 Bewegung des Hintergrundes sollte nicht mit gleicher Geschwindigkeit erfolgen wie die Bewegung relativ zu anderen Spielern oder Asteroiden, sondern sehr viel langsamer. (Um ein Gefühl dafür zu vermitteln, dass die Sterne weiter entfernt sind als z.b andere Raumschiffe.) 
 
-### Asteroiden
+## Asteroiden
  
 Form nach Vorbild von Atari.
 Größe variiert: Beispielsweise könnte eine solche Verteilung funktionieren: Die Maximale Größe ist das 10-fache der Standard Größe, die minimale ein Zehntel. Die Wahrscheinlichkeit für die entsprechenden Größen erfolgt nach der Gaußschen Normalverteilung. Sodass die Normal-großen Asteroiden am wahrscheinlichsten sind und die extreme sehr unwahrscheinlich. Die Hitpoints der Asteroiden sind proportional zu der Größe.
