@@ -3,7 +3,7 @@
 **server --> client**
 
     {
-        players: [], //array of Player objectects
+        players: [], //array of Player objects
         ai: [],
         asteroids: [],
         items: []
