@@ -13,9 +13,9 @@
 
 	{
 		id: 0,
-		name: "bob",
-		pos: {x:0,y:0},
-		vel: {x:0,y:0},
-		alpha: 0,
-		health:1
+		n: "bob",     //nick
+		p: {x:0,y:0}, //position
+		v: {x:0,y:0}, //velocity
+		a: 0,         //alpha (orientation)
+		h:100         //health
 	}
