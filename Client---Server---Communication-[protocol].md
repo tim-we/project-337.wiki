@@ -1,3 +1,15 @@
+via JSON
+
+## connecting
+
+**client --> server**
+
+    {
+        cmd: 'join',
+        ver: CLIENT_VERSION,
+        name: PLAYER_NAME
+    }
+
 ## in-game
 
 **server --> client**
